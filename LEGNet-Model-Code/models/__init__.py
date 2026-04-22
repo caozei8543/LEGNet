@@ -1,0 +1,1 @@
+from .legnet import LEGNet
